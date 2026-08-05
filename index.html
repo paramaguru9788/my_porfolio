@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Paramaguru B — Linux Administrator</title>
+<meta name="description" content="Paramaguru B — B.Com (Computer Applications) graduate, Linux Administrator / System Administrator, Bash automation, Python, networking." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="brand">paramaguru<span class="brand-at">@</span>admin<span class="cursor-inline">_</span></span>
+    <nav class="navlinks">
+      <a href="#about">whoami</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO / INTERACTIVE TERMINAL ============ -->
+<section class="hero" id="top">
+  <div class="terminal" id="terminal">
+    <div class="terminal-titlebar">
+      <span class="dot dot-red"></span>
+      <span class="dot dot-yellow"></span>
+      <span class="dot dot-green"></span>
+      <span class="terminal-title">paramaguru@localhost: ~</span>
+    </div>
+    <div class="terminal-body" id="terminalBody">
+      <!-- boot lines injected by JS -->
+    </div>
+    <div class="terminal-inputline">
+      <span class="prompt">paramaguru@localhost<span class="prompt-tilde">:~$</span></span>
+      <input type="text" id="terminalInput" class="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command input" />
+      <span class="blink-cursor" aria-hidden="true">▊</span>
+    </div>
+  </div>
+  <p class="hero-hint">Type <code>help</code> in the terminal above, or just scroll — <span class="hero-hint-arrow">↓</span></p>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="section-inner">
+    <p class="filepath">~/about.md</p>
+    <h2 class="section-heading"># whoami</h2>
+    <div class="panel">
+      <p>
+        I'm <strong>Paramaguru B</strong>, a <strong>B.Com (Computer Applications)</strong> graduate
+        with hands-on training in <strong>Linux Administration</strong>. I'm building a career around
+        system administration, infrastructure management, and automation — the kind of work that
+        keeps servers, services, and the people depending on them running quietly in the background.
+      </p>
+      <p>
+        My focus is on understanding how operating systems, services, networks, users, files, and
+        applications fit together into environments that are reliable, secure, and efficient. I'm
+        looking for my first role as a <strong>Linux Administrator / System Administrator</strong>,
+        where I can apply what I've learned, pick up real production experience, and keep growing
+        under people who've done this longer than I have.
+      </p>
+      <p>
+        Outside of the core admin work, I spend time practising commands, breaking things on purpose
+        in a sandbox so I can learn how to fix them, and writing small scripts that remove one more
+        manual step from a repetitive task.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section section-alt" id="skills">
+  <div class="section-inner">
+    <p class="filepath">~/skills$ ls -la</p>
+    <h2 class="section-heading"># technical skills</h2>
+
+    <div class="skill-groups">
+
+      <div class="skill-group">
+        <p class="skill-group-label">drwxr-xr-x  <span class="skill-group-name">linux-administration/</span></p>
+        <div class="chips">
+          <span class="chip">Filesystem Management</span>
+          <span class="chip">Package Mgmt (APT / YUM)</span>
+          <span class="chip">User &amp; Group Admin</span>
+          <span class="chip">Process &amp; Service Mgmt</span>
+          <span class="chip">Cron &amp; Automation</span>
+          <span class="chip">System Monitoring</span>
+          <span class="chip">Backup &amp; Restore</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <p class="skill-group-label">drwxr-xr-x  <span class="skill-group-name">scripting-and-programming/</span></p>
+        <div class="chips">
+          <span class="chip">Bash Shell Scripting</span>
+          <span class="chip">Python</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <p class="skill-group-label">drwxr-xr-x  <span class="skill-group-name">remote-access-and-transfer/</span></p>
+        <div class="chips">
+          <span class="chip">SSH</span>
+          <span class="chip">FTP / SFTP</span>
+          <span class="chip">PuTTY</span>
+          <span class="chip">Git Bash</span>
+          <span class="chip">FileZilla</span>
+          <span class="chip">WinSCP</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <p class="skill-group-label">drwxr-xr-x  <span class="skill-group-name">networking-and-services/</span></p>
+        <div class="chips">
+          <span class="chip">DNS</span>
+          <span class="chip">HTTP / HTTPS</span>
+          <span class="chip">NFS</span>
+          <span class="chip">SMB / CIFS</span>
+          <span class="chip">MySQL (basic)</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="section-inner">
+    <p class="filepath">~/projects$ man ./project</p>
+    <h2 class="section-heading"># projects</h2>
+
+    <article class="manpage">
+      <div class="manpage-header">
+        <span>SYSTEM-HEALTH-REPORT-GENERATOR(1)</span>
+        <span>SYSTEM-HEALTH-REPORT-GENERATOR(1)</span>
+      </div>
+
+      <h3 class="man-section">NAME</h3>
+      <p class="man-indent"><strong>system-health-report-generator</strong> — automated Linux system health monitoring and reporting</p>
+
+      <h3 class="man-section">SYNOPSIS</h3>
+      <p class="man-indent mono">./health_report.sh &lt;OUTPUT_DIRECTORY&gt;</p>
+
+      <h3 class="man-section">DESCRIPTION</h3>
+      <p class="man-indent">
+        A Bash shell script that automates Linux system health monitoring. It collects CPU
+        utilization, disk usage, memory usage, and system uptime, then compiles the results
+        into a structured, readable report.
+      </p>
+
+      <h3 class="man-section">FEATURES</h3>
+      <ul class="man-list">
+        <li>Validates whether the target directory and report file already exist before writing</li>
+        <li>Automates directory and file creation when they don't, removing manual setup</li>
+        <li>Generates a structured health report and stores it at a user-specified location</li>
+        <li>Displays the generated report in the terminal for quick verification</li>
+      </ul>
+    </article>
+
+    <article class="manpage">
+      <div class="manpage-header">
+        <span>AUTOMATED-LINUX-BACKUP-SYSTEM(1)</span>
+        <span>AUTOMATED-LINUX-BACKUP-SYSTEM(1)</span>
+      </div>
+
+      <h3 class="man-section">NAME</h3>
+      <p class="man-indent"><strong>automated-linux-backup-system</strong> — reliable, timestamped directory backups</p>
+
+      <h3 class="man-section">SYNOPSIS</h3>
+      <p class="man-indent mono">./backup.sh &lt;SOURCE_DIR&gt; &lt;DESTINATION_DIR&gt;</p>
+
+      <h3 class="man-section">DESCRIPTION</h3>
+      <p class="man-indent">
+        A Bash shell script that automates backup of Linux directories. It produces uniquely
+        named, timestamp-based compressed backup files and is built around validation and
+        error handling rather than assuming the happy path.
+      </p>
+
+      <h3 class="man-section">FEATURES</h3>
+      <ul class="man-list">
+        <li>Validates source and destination directories before running</li>
+        <li>Automatically creates the destination directory when required</li>
+        <li>Checks command exit status and reports clear success / failure messages</li>
+        <li>Maintains a timestamped backup log for auditing and troubleshooting</li>
+        <li>Includes input validation and retry logic so a failed run isn't a dead end</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section-alt" id="contact">
+  <div class="section-inner">
+    <p class="filepath">~$ ./contact.sh</p>
+    <h2 class="section-heading"># get in touch</h2>
+
+    <div class="panel contact-script">
+      <p class="code-line"><span class="code-comment">#!/bin/bash</span></p>
+      <p class="code-line"><span class="code-comment"># contact.sh — reach Paramaguru B</span></p>
+      <p class="code-line">&nbsp;</p>
+      <p class="code-line"><span class="code-var">EMAIL</span>=<span class="code-string">"paramaguru.example@gmail.com"</span></p>
+      <p class="code-line"><span class="code-var">PHONE</span>=<span class="code-string">"+91-XXXXXXXXXX"</span></p>
+      <p class="code-line"><span class="code-var">LOCATION</span>=<span class="code-string">"Tamil Nadu, India"</span></p>
+      <p class="code-line">&nbsp;</p>
+      <p class="code-line"><span class="code-fn">echo</span> <span class="code-string">"Open to Linux Administrator / System Administrator roles."</span></p>
+
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:paramaguru.example@gmail.com">
+          <span>email</span>
+        </a>
+        <button class="btn" data-copy="+91-XXXXXXXXXX" type="button">
+          <span>copy phone</span>
+        </button>
+        <a class="btn" href="#" data-placeholder="github" target="_blank" rel="noopener">
+          <span>github</span>
+        </a>
+        <a class="btn" href="#" data-placeholder="linkedin" target="_blank" rel="noopener">
+          <span>linkedin</span>
+        </a>
+      </div>
+      <p class="edit-note">// edit EMAIL, PHONE, github &amp; linkedin links in index.html / script.js before publishing</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2026 Paramaguru B &nbsp;·&nbsp; built with <span class="mono">html / css / js</span> &nbsp;·&nbsp; exit 0</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
